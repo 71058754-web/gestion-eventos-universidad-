@@ -1,0 +1,48 @@
+{
+  "eventos": [
+    {
+      "nombre": "Taller de React1",
+      "fecha": "2026-07-20",
+      "lugar": "Auditorio Principal",
+      "id": "1"
+    },
+    {
+      "nombre": "asdasdasd",
+      "descripcion": "asdasd",
+      "fecha": "0012-03-12",
+      "hora": "12:03",
+      "lugar": "asdas",
+      "organizador": "asdsa",
+      "cupos": 12321421,
+      "id": "Kvtrw8xUhmw"
+    }
+  ],
+  "participantes": [
+    {
+      "id": "1",
+      "nombres": "Juan Pérez",
+      "dni": "71234567",
+      "correo": "juan@correo.com",
+      "telefono": "987654321",
+      "carrera": "Ingeniería de Sistemas",
+      "ciclo": "VIII"
+    },
+    {
+      "nombres": "andy garcia",
+      "dni": "71058754",
+      "correo": "agari@gmail.com",
+      "telefono": "941451565",
+      "carrera": "ing sistemas",
+      "ciclo": "6",
+      "id": "EtmDV29YpKA"
+    }
+  ],
+  "inscripciones": [
+    {
+      "id": "1",
+      "participanteId": 1,
+      "eventoId": 1
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}
